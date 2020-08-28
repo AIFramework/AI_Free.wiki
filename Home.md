@@ -1,4 +1,15 @@
-# Документация на AI Framework версия 2.1 Free
+# AIFramework версия 2.1 Free
+Публичная версия ИИ фреймворка
+
+* ## [Пакет NuGet](https://www.nuget.org/packages/AI)
+
+* ## [Релиз 16.08.2020](https://github.com/AIFramework/AI_Free/blob/master/Aug2020Free.md)
+
+Презентация [полной версии](https://docs.google.com/presentation/d/1W0DY10chKeZeJ59CCiAnNEdMEtpEc39Khu5tPIPmfCQ), релиз намечен на декабрь 2020г, предрелиз с изменением текущей (урезанной) версии на август 2020г.
+
+* .Net Framework 4.5
+
+# Документация
 
 * ### [Примеры использования](https://github.com/AIFramework/AI_Free/wiki/Examples-of-using-(rus))
 
@@ -37,18 +48,39 @@
       * [Линейный без смещения](https://github.com/AIFramework/AI_Free/wiki/LinearLayer)
       * [Сверточный 2D](https://github.com/AIFramework/AI_Free/wiki/ConvolutionLayer)
       * [MaxPooling2D](https://github.com/AIFramework/AI_Free/wiki/MaxPooling)
+      * Unpooling
       * [UpSampling с бикубической интерполяцией](https://github.com/AIFramework/AI_Free/wiki/Upsampling2dBicibic)
       * [Flatten](https://github.com/AIFramework/AI_Free/wiki/Flatten)
+      * GRU
+      * LSTM
+      * RNN
+      * FilterCell
+      * FilterLayer
+      * Activation
     * Активационные функции
       * [ReLU и pReLU](https://github.com/AIFramework/AI_Free/wiki/ReLU)
       * [Линейный](https://github.com/AIFramework/AI_Free/wiki/LinearUnit)
       * [Софтмакс](https://github.com/AIFramework/AI_Free/wiki/SoftmaxUnit)
       * [Гиперболический тангенс](https://github.com/AIFramework/AI_Free/wiki/TanhUnit) 
       * [Сигмоидальный](https://github.com/AIFramework/AI_Free/wiki/SigmoidUnit)
+      * Арктангенс
+      * ElliotSig
+      * Гауссова РБФ
+      * SQN
+      * SQ-RBF
+      * PLU
     * Функции ошибки
       * [CrossEntropyWithSoftmax](https://github.com/AIFramework/AI_Free/wiki/CrossEntropyWithSoftmax)
       * [LossMeanSqrSqrt](https://github.com/AIFramework/AI_Free/wiki/LossMeanSqrSqrt)
       * [LossSumOfSquares](https://github.com/AIFramework/AI_Free/wiki/LossSumOfSquares)  
+    * Оптимизаторы
+      * SGD
+      * Nesterov
+      * Adagrad
+      * Adadelta
+      * RmsProp
+      * Adam
+      * Adamax
  
 
    * #### Цифровая обработка сигналов
@@ -67,7 +99,7 @@
       * [Элемент управления для отрисовки графиков](https://github.com/AIFramework/AI_Free/wiki/ChartVisual)
       * [Тепловые карты](https://github.com/AIFramework/AI_Free/wiki/HeatMapControl)
 
-
+---
 ## Разделы
 
 * #### Алгебра - Решение СЛАУ ( [Метод Гаусса](https://github.com/AIFramework/AI_Free/wiki/Gauss), [Метод Крамера](https://github.com/AIFramework/AI_Free/wiki/Kramer))
@@ -84,4 +116,6 @@
 
 
 ---
-* [Информация о лицензиях](https://github.com/AIFramework/AI_Free/blob/master/Docs/INFO)
+* #### [Информация о лицензиях](https://github.com/AIFramework/AI_Free/blob/master/Docs/INFO)
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nd/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nd/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nd/4.0/">Creative Commons Attribution-NoDerivatives 4.0 International License</a>.
